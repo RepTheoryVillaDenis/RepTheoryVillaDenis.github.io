@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="en">
- 
+<html lang="en-GB">
+
   <!-- ==========================================================
        HEAD
        ========================================================== -->
@@ -65,16 +65,25 @@
         <a href="index.html" aria-current="page">
 
           <i class="fa-solid fa-house" aria-hidden="true"></i>
+
           Home
 
         </a>
 
 
+
         <!-- Editions dropdown -->
 
-        <details>
+        <div class="dropdown">
 
-          <summary>
+          <button
+            class="dropdown-toggle"
+            type="button"
+            id="editionsDropdown"
+            data-toggle="dropdown"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
 
             <i
               class="fa-solid fa-calendar-days"
@@ -83,29 +92,54 @@
 
             Editions
 
-            <i
-              class="fa-solid fa-chevron-down"
-              aria-hidden="true"
-            ></i>
-
-          </summary>
+          </button>
 
 
-          <div class="years">
+          <div
+            class="dropdown-menu"
+            aria-labelledby="editionsDropdown"
+          >
 
-            <a href="/RepVillaDenis27/">2027</a>
-            <a href="/RepVillaDenis26/">2026</a>
-            <a href="/RepVillaDenis24/">2024</a>
-            <a href="/RepVillaDenis23/">2023</a>
-            <a href="/RepVillaDenis22/">2022</a>
-            <a href="/RepVillaDenis21/">2021</a>
-            <a href="/RepVillaDenis20/">2020</a>
-            <a href="/RepVillaDenis19/">2019</a>
-            <a href="/RepKL17/">2017</a>
+            <a class="dropdown-item" href="/RepVillaDenis27/">
+              2027
+            </a>
+
+            <a class="dropdown-item" href="/RepVillaDenis26/">
+              2026
+            </a>
+
+            <a class="dropdown-item" href="/RepVillaDenis24/">
+              2024
+            </a>
+
+            <a class="dropdown-item" href="/RepVillaDenis23/">
+              2023
+            </a>
+
+            <a class="dropdown-item" href="/RepVillaDenis22/">
+              2022
+            </a>
+
+            <a class="dropdown-item" href="/RepVillaDenis21/">
+              2021
+            </a>
+
+            <a class="dropdown-item" href="/RepVillaDenis20/">
+              2020
+            </a>
+
+            <a class="dropdown-item" href="/RepVillaDenis19/">
+              2019
+            </a>
+
+            <a class="dropdown-item" href="/RepKL17/">
+              2017
+            </a>
 
           </div>
 
-        </details>
+        </div>
+
 
 
         <!-- Directions -->
@@ -122,6 +156,7 @@
         </a>
 
 
+
         <!-- Photos -->
 
         <a href="photos.html">
@@ -134,6 +169,7 @@
           Photos
 
         </a>
+
 
 
         <!-- RPTU logo -->
@@ -264,7 +300,7 @@
 
             <img
               src="images/cover/GroupPhoto_26_Villa_B.JPG"
-              alt="Group photograph 2026"
+              alt=""
               loading="lazy"
             />
 
@@ -282,13 +318,14 @@
           </a>
 
 
+
           <!-- 2024 -->
 
           <a class="edition" href="/RepVillaDenis24/">
 
             <img
               src="images/cover/Group_24.JPG"
-              alt="Group photograph 2024"
+              alt=""
               loading="lazy"
             />
 
@@ -306,13 +343,14 @@
           </a>
 
 
+
           <!-- 2023 -->
 
           <a class="edition" href="/RepVillaDenis23/">
 
             <img
               src="images/cover/Group23B-min.JPG"
-              alt="Group photograph 2023"
+              alt=""
               loading="lazy"
             />
 
@@ -330,13 +368,14 @@
           </a>
 
 
+
           <!-- 2022 -->
 
           <a class="edition" href="/RepVillaDenis22/">
 
             <img
               src="images/cover/Group22.JPG"
-              alt="Group photograph 2022"
+              alt=""
               loading="lazy"
             />
 
@@ -354,13 +393,14 @@
           </a>
 
 
+
           <!-- 2021 -->
 
           <a class="edition" href="/RepVillaDenis21/">
 
             <img
               src="images/cover/Group21B.JPG"
-              alt="Group photograph 2021"
+              alt=""
               loading="lazy"
             />
 
@@ -378,13 +418,14 @@
           </a>
 
 
+
           <!-- 2020 -->
 
           <a class="edition" href="/RepVillaDenis20/">
 
             <img
               src="images/cover/Group_20_C.jpeg"
-              alt="Group photograph 2020"
+              alt=""
               loading="lazy"
             />
 
@@ -402,13 +443,14 @@
           </a>
 
 
+
           <!-- 2019 -->
 
           <a class="edition" href="/RepVillaDenis19/">
 
             <img
               src="images/cover/group2019.jpeg"
-              alt="Group photograph 2019"
+              alt=""
               loading="lazy"
             />
 
@@ -426,13 +468,14 @@
           </a>
 
 
+
           <!-- 2017 -->
 
           <a class="edition" href="/RepKL17/">
 
             <img
               src="images/cover/RepKL17_2.jpg"
-              alt="Group photograph 2017"
+              alt=""
               loading="lazy"
             />
 
@@ -613,6 +656,7 @@
           </small>
 
 
+
           <!-- Legal information -->
 
           <div class="footer-legal">
@@ -648,6 +692,7 @@
           </div>
 
 
+
           <!-- Photo credits -->
 
           <small>
@@ -667,38 +712,20 @@
          JAVASCRIPT
          ========================================================== -->
 
-    <script>
 
-      // Editions dropdown menu
+    <!-- jQuery -->
 
-      const menu = document.querySelector("nav details");
-
-
-      // Close the dropdown when clicking outside
-
-      document.addEventListener("click", (event) => {
-
-        if (!menu.contains(event.target)) {
-          menu.open = false;
-        }
-
-      });
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.slim.min.js"
+    ></script>
 
 
-      // Close the dropdown when pressing Escape
+    <!-- Bootstrap 4 including Popper -->
 
-      document.addEventListener("keydown", (event) => {
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+    ></script>
 
-        if (event.key === "Escape" && menu.open) {
-
-          menu.open = false;
-          menu.querySelector("summary").focus();
-
-        }
-
-      });
-
-    </script>
 
   </body>
 
