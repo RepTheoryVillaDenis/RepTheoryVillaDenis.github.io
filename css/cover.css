@@ -1,8 +1,13 @@
+/* ================================================================
+   GENERAL SETTINGS
+   ================================================================ */
+
 :root {
   --navy: #112955;
   --edge: clamp(16px, 5vw, 110px);
 }
- 
+
+
 body {
   margin: 0;
   background: #f6f8fb;
@@ -10,9 +15,11 @@ body {
   font-family: Arial, sans-serif;
 }
 
+
 .wrap {
   margin-inline: var(--edge);
 }
+
 
 header,
 footer,
@@ -21,10 +28,22 @@ footer,
   color: white;
 }
 
+
 a,
 a:hover {
   color: inherit;
 }
+
+
+
+/* ================================================================
+   NAVIGATION BAR
+   ================================================================ */
+
+header {
+  background: #081d3b;
+}
+
 
 nav {
   gap: clamp(16px, 3vw, 48px);
@@ -32,63 +51,102 @@ nav {
   font-size: 0.94rem;
 }
 
+
 nav i,
 h2 i {
   margin-right: 6px;
 }
+
+
+
+/* ----------------------------------------------------------------
+   Editions dropdown menu
+   ---------------------------------------------------------------- */
 
 summary {
   list-style: none;
   cursor: pointer;
 }
 
+
 summary::-webkit-details-marker {
   display: none;
 }
+
 
 summary i:last-child {
   font-size: 0.65em;
   margin: 0 0 0 4px;
 }
 
+
 details {
   position: relative;
 }
 
+
 .years {
   position: absolute;
   z-index: 2;
+
   top: calc(100% + 10px);
   left: -12px;
+
+  width: 120px;
+
   background: white;
   color: var(--navy);
-  width: 120px;
+
   border-radius: 5px;
   box-shadow: 0 6px 24px #0002;
 }
+
 
 .years a {
   display: block;
   padding: 8px 18px;
 }
 
+
 .years a:hover {
   background: #edf2f8;
 }
 
+
+
+/* ----------------------------------------------------------------
+   RPTU logo
+   ---------------------------------------------------------------- */
+
 .logo img {
   width: 78px;
-  background: white;
-  padding: 3px;
-  border-radius: 2px;
+  display: block;
 }
+
+
+
+/* ================================================================
+   JUMBOTRON
+   ================================================================ */
 
 .hero {
   display: grid;
-  grid-template-columns: 44% 56%;
+
+  grid-template-columns: 47% 53%;
   align-items: center;
-  border-top: 1px solid #ffffff24;
+
+  background: var(--navy);
+
+  /* Separation between navigation bar and jumbotron */
+
+  border-top: 3px solid #86b7d7;
 }
+
+
+
+/* ----------------------------------------------------------------
+   Photograph
+   ---------------------------------------------------------------- */
 
 .hero img {
   width: 100%;
@@ -96,130 +154,245 @@ details {
   display: block;
 }
 
+
+
+/* ----------------------------------------------------------------
+   Typography
+   ---------------------------------------------------------------- */
+
 h1,
 h3,
 .edition span {
   font-family: Georgia, serif;
 }
 
+
 h1 {
-  margin: 0 0 0 var(--edge);
-  font-size: clamp(24px, 3.8vw, 90px);
+  margin: 0 var(--edge);
+
+  font-size: min(3.2vw, 90px);
   line-height: 1.15;
 }
+
 
 em {
   font-size: 0.84em;
 }
 
+
+
+/* ================================================================
+   MAIN CONTENT
+   ================================================================ */
+
 main {
   padding-block: clamp(22px, 3vw, 56px);
 }
 
+
+
+/* ----------------------------------------------------------------
+   Common card style
+   ---------------------------------------------------------------- */
+
 .next,
 .edition {
   background: white;
+
   border: 1px solid #dfe5ec;
   border-radius: 7px;
+
   box-shadow: 0 3px 12px #1129550a;
 }
 
+
+
+/* ================================================================
+   NEXT EDITION
+   ================================================================ */
+
 .next {
   display: flex;
+
   align-items: center;
   justify-content: space-between;
+
   gap: 20px;
+
   padding: clamp(20px, 2.6vw, 48px);
   margin-bottom: 38px;
 }
 
+
+
+/* ----------------------------------------------------------------
+   Section headings
+   ---------------------------------------------------------------- */
+
 h2 {
   text-transform: uppercase;
-  font:
-    bold 0.87rem Arial,
-    sans-serif;
+
+  font-family: Arial, sans-serif;
+  font-size: 0.87rem;
+  font-weight: bold;
+  line-height: normal;
+
   letter-spacing: 0.13em;
+
   margin-bottom: 16px;
 }
+
 
 h3 {
   font-size: clamp(28px, 2.6vw, 48px);
 }
+
+
+
+/* ----------------------------------------------------------------
+   Date and location
+   ---------------------------------------------------------------- */
 
 p {
   color: #43536a;
   margin: 0;
 }
 
+
 p span::before {
   content: " · ";
   margin: 0 8px;
 }
+
+
+
+/* ----------------------------------------------------------------
+   View meeting button
+   ---------------------------------------------------------------- */
 
 .next .btn {
   padding: 12px 21px;
   white-space: nowrap;
 }
 
+
 .btn i {
   margin-left: 12px;
 }
+
 
 .next .btn:hover {
   color: white;
   background: #294d78;
 }
 
+
+
+/* ================================================================
+   PREVIOUS EDITIONS
+   ================================================================ */
+
 #photos h2 {
   padding-bottom: 14px;
-  border-bottom: 1px solid #cdd7e3;
   margin-bottom: 22px;
+
+  border-bottom: 1px solid #cdd7e3;
 }
+
+
+
+/* ----------------------------------------------------------------
+   Gallery
+   ---------------------------------------------------------------- */
 
 .gallery {
   display: grid;
+
   grid-template-columns: repeat(4, 1fr);
+
   gap: clamp(14px, 1.8vw, 32px);
 }
+
+
+
+/* ----------------------------------------------------------------
+   Individual edition cards
+   ---------------------------------------------------------------- */
 
 .edition {
   overflow: hidden;
 }
 
+
 .edition img {
   width: 100%;
-  aspect-ratio: 4/3;
+
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+
   display: block;
 }
+
+
+
+/* ----------------------------------------------------------------
+   Individual adjustments to photograph positions
+   ---------------------------------------------------------------- */
 
 .edition[href="/RepVillaDenis20/"] img {
   object-position: 50% 77%;
 }
 
+
+.edition[href="/RepVillaDenis19/"] img {
+  object-position: 50% 0%;
+}
+
+
+
+/* ----------------------------------------------------------------
+   Card captions
+   ---------------------------------------------------------------- */
+
 .edition span {
   display: flex;
+
   justify-content: space-between;
   align-items: center;
+
   padding: 14px 18px;
+
   font-size: 1.28rem;
 }
+
 
 .edition i {
   font-size: 0.82rem;
 }
 
+
+
+/* ================================================================
+   HOVER EFFECTS AND ACCESSIBILITY
+   ================================================================ */
+
 .edition:hover {
   text-decoration: none;
+
   box-shadow: 0 7px 20px #11295520;
 }
+
 
 :focus-visible {
   outline: 3px solid #d88a26;
   outline-offset: 3px;
 }
 
+
+/* Subtle movement of edition cards */
+
 @media (prefers-reduced-motion: no-preference) {
+
   .edition {
     transition:
       transform 0.2s,
@@ -229,87 +402,145 @@ p span::before {
   .edition:hover {
     transform: translateY(-3px);
   }
+
 }
+
+
+
+/* ================================================================
+   FOOTER
+   ================================================================ */
 
 footer {
   padding: 24px 0;
   font-size: 0.88rem;
 }
 
+
 footer .wrap {
   gap: 12px;
 }
 
+
+
+/* ================================================================
+   RESPONSIVE DESIGN
+   ================================================================ */
+
+
+/* ----------------------------------------------------------------
+   Tablets and smaller screens
+   ---------------------------------------------------------------- */
+
 @media (max-width: 991px) {
+
   .gallery {
     grid-template-columns: repeat(2, 1fr);
   }
+
 
   p span {
     display: block;
   }
 
+
   p span::before {
     content: none;
   }
+
 }
 
+
+
+/* ----------------------------------------------------------------
+   Small tablets and smartphones
+   ---------------------------------------------------------------- */
+
 @media (max-width: 740px) {
+
+
+  /* Jumbotron */
+
   .hero {
     display: flex;
+
     flex-direction: column;
     align-items: stretch;
   }
 
+
   h1 {
-    font-size: 8vw;
+    font-size: 7.7vw;
     padding: 26px 0;
   }
 
+
+  /* Navigation bar */
+
   nav {
     flex-wrap: wrap;
-    gap: 0;
     justify-content: space-between;
+
+    gap: 0;
+
     min-height: 60px;
+
     font-size: 0.82rem;
   }
+
 
   nav > a,
   summary {
     padding: 14px 0;
   }
 
+
   nav .logo {
     display: none;
   }
 
+
   nav i {
     display: block !important;
+
     text-align: center;
+
     margin: 0 0 5px;
   }
+
 
   summary i:last-child {
     display: none !important;
   }
+
+
+  /* Next edition */
 
   .next {
     flex-direction: column;
     align-items: flex-start;
   }
 
+
+  /* Previous editions */
+
   .edition span {
     font-size: 1rem;
     padding: 10px;
   }
+
 }
 
+
+
+/* ----------------------------------------------------------------
+   Small smartphones
+   ---------------------------------------------------------------- */
+
 @media (max-width: 520px) {
+
   .gallery {
     grid-template-columns: 1fr;
   }
-}
 
-.edition[href="/RepVillaDenis19/"] img {
-  object-position: 50% 0%;
 }
