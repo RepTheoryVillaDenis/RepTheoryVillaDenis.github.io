@@ -2,7 +2,7 @@
   --navy: #112955;
   --edge: clamp(16px, 5vw, 110px);
 }
-
+ 
 body {
   margin: 0;
   background: #f6f8fb;
