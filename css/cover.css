@@ -37,6 +37,21 @@ a:hover {
 
 
 /* ================================================================
+   EXTERNAL LINKS
+   ================================================================ */
+
+.external-icon {
+  margin-left: 0.2em;
+
+  font-size: 0.72em;
+  vertical-align: 0.12em;
+
+  color: #9dccec;
+}
+
+
+
+/* ================================================================
    NAVIGATION BAR
    ================================================================ */
 
@@ -47,7 +62,9 @@ header {
 
 nav {
   gap: clamp(16px, 3vw, 48px);
+
   min-height: 68px;
+
   font-size: 0.94rem;
 }
 
@@ -104,6 +121,7 @@ details {
 
 .years a {
   display: block;
+
   padding: 8px 18px;
 }
 
@@ -119,8 +137,9 @@ details {
    ---------------------------------------------------------------- */
 
 .logo img {
-  width: 78px;
   display: block;
+
+  width: 78px;
 }
 
 
@@ -149,9 +168,10 @@ details {
    ---------------------------------------------------------------- */
 
 .hero img {
+  display: block;
+
   width: 100%;
   height: auto;
-  display: block;
 }
 
 
@@ -325,12 +345,12 @@ p span::before {
 
 
 .edition img {
+  display: block;
+
   width: 100%;
 
   aspect-ratio: 4 / 3;
   object-fit: cover;
-
-  display: block;
 }
 
 
@@ -399,6 +419,7 @@ p span::before {
       box-shadow 0.2s;
   }
 
+
   .edition:hover {
     transform: translateY(-3px);
   }
@@ -432,9 +453,9 @@ footer {
 .footer-columns {
   display: grid;
 
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
 
-  max-width: 860px;
+  max-width: 1200px;
   margin-inline: auto;
 
   gap: 30px;
@@ -450,6 +471,7 @@ footer {
 
 .footer-columns h2 {
   margin-bottom: 12px;
+
   font-size: 0.8rem;
 }
 
@@ -559,7 +581,7 @@ footer a:hover {
    Responsive footer
    ---------------------------------------------------------------- */
 
-@media (max-width: 760px) {
+@media (max-width: 960px) {
 
   .footer-columns {
     grid-template-columns: 1fr;
