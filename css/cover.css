@@ -416,6 +416,170 @@ p span::before {
 }
 
 
+/* ================================================================
+   DIRECTIONS PAGE
+   ================================================================ */
+
+
+/* ----------------------------------------------------------------
+   Jumbotron
+   ---------------------------------------------------------------- */
+
+.route-hero {
+  grid-template-columns: 61% 39%;
+}
+
+
+.route-hero > div {
+  padding: 26px var(--edge);
+}
+
+
+.route-hero h1 {
+  margin: 0 0 16px;
+
+  font-size: clamp(36px, 4vw, 72px);
+}
+
+
+.route-hero address {
+  margin: 0;
+
+  line-height: 1.7;
+
+  color: #dae6f5;
+}
+
+
+.route-hero a {
+  font-size: 1.14rem;
+
+  color: white;
+}
+
+
+
+/* ----------------------------------------------------------------
+   Two-column layout
+   ---------------------------------------------------------------- */
+
+.routes {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 24px;
+}
+
+
+
+/* ----------------------------------------------------------------
+   Cards
+   ---------------------------------------------------------------- */
+
+.routes section {
+  display: flex;
+
+  flex-direction: column;
+
+  padding: clamp(20px, 2.2vw, 38px);
+
+  background: white;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 7px;
+
+  box-shadow: 0 3px 12px #1129550a;
+}
+
+
+
+/* ----------------------------------------------------------------
+   Paragraphs
+   ---------------------------------------------------------------- */
+
+.routes p {
+  line-height: 1.65;
+}
+
+
+.routes section p {
+  margin-bottom: 16px;
+}
+
+
+
+/* ----------------------------------------------------------------
+   Links
+   ---------------------------------------------------------------- */
+
+.routes a {
+  color: #204e81;
+
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+
+
+/* Align the links at the bottom of both cards */
+
+.routes section > a {
+  margin-top: auto;
+
+  align-self: flex-start;
+}
+
+
+.routes .external-icon {
+  color: inherit;
+}
+
+
+
+/* ----------------------------------------------------------------
+   Interactive map
+   ---------------------------------------------------------------- */
+
+/* Span both columns */
+
+#walking-route {
+  grid-column: 1 / -1;
+}
+
+
+
+/* Map heading and link to full map */
+
+.route-heading {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-bottom: 18px;
+}
+
+
+.route-heading h2 {
+  margin: 0;
+}
+
+
+
+/* Embedded OpenStreetMap */
+
+.routes iframe {
+  width: 100%;
+
+  height: clamp(380px, 38vw, 620px);
+
+  border: 0;
+}
+
+
 
 /* ================================================================
    FOOTER
@@ -670,6 +834,39 @@ footer a:hover {
 
   .gallery {
     grid-template-columns: 1fr;
+  }
+
+}
+
+
+
+
+
+/* ================================================================
+   RESPONSIVE DESIGN — DIRECTIONS PAGE
+   ================================================================ */
+
+@media (max-width: 800px) {
+
+
+  /* Single-column layout */
+
+  .routes {
+    grid-template-columns: 1fr;
+
+    gap: 16px;
+  }
+
+
+  /* Jumbotron */
+
+  .route-hero {
+    display: block;
+  }
+
+
+  .route-hero h1 {
+    padding: 0;
   }
 
 }
