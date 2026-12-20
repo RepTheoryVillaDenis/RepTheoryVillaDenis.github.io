@@ -1,0 +1,177 @@
+/* Photographs */
+.photo-title {
+  border-top: 3px solid #86b7d7;
+  background: var(--navy);
+  padding-block: 32px;
+}
+.photo-title h1 {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(32px, 3.6vw, 58px);
+}
+.photo-title p {
+  color: #d3e2f5;
+  margin-top: 6px;
+  font: italic 1.15rem Georgia, serif;
+}
+.archive {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(210px, 20vw, 290px);
+  align-items: start;
+  gap: 3vw;
+}
+.album-index {
+  grid-column: 2;
+  grid-row: 1;
+  background: white;
+  padding: 22px;
+  border-radius: 7px;
+  border: 1px solid #dfe5ec;
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+}
+.album-index h2 {
+  margin-bottom: 12px;
+}
+.jump a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .94rem;
+  padding: 8px 4px;
+  border-top: 1px solid #e6ecf2;
+}
+.jump small {
+  color: #526984;
+}
+.jump a:hover {
+  background: #edf3fa;
+}
+.album {
+  margin-bottom: 38px;
+  scroll-margin-top: 16px;
+}
+.caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #cdd7e3;
+  color: var(--navy);
+}
+.caption h2, .caption strong {
+  margin: 0;
+  font: 1.85rem Georgia, serif;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.caption small {
+  font-size: .86rem;
+  color: #425f81;
+}
+.shots {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.shots a {
+  overflow: hidden;
+  border-radius: 6px;
+  background: #e4ebf3;
+}
+.shots img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.shots a:only-child, .shots a.wide {
+  grid-column: 1 / -1;
+}
+.shots a:only-child img, .shots a.wide img {
+  aspect-ratio: auto;
+  max-height: 65vh;
+  object-fit: contain;
+}
+.shots a:hover img {
+  opacity: .88;
+}
+@media (max-width: 900px) {
+  .archive { display: block; }
+  .album-index {
+    position: static;
+    max-height: none;
+    margin-bottom: 22px;
+    padding: 14px;
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .jump a {
+    padding: 6px 10px;
+    background: #edf3fa;
+    border: 0;
+    border-radius: 4px;
+  }
+  .jump small { display: none; }
+}
+@media (max-width: 600px) {
+  .shots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .caption h2 { font-size: 1.5rem; }
+}
+
+/* Featured group photograph in each annual album */
+.album[id^="album-20"] .shots a:first-child:not(:only-child) {
+  grid-column: span 2;
+}
+
+@media (min-width: 601px) {
+  .album[id^="album-20"] .shots a:first-child:not(:only-child) {
+    grid-row: span 2;
+    position: relative;
+  }
+
+  .album[id^="album-20"] .shots a:first-child:not(:only-child) img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  /* Three adjacent detail photographs match a portrait group shot. */
+  :is(#album-2023, #album-2021, #album-2017) .shots a:first-child {
+    grid-row: span 3 !important;
+  }
+
+  :is(#album-2023, #album-2021, #album-2017) .shots a:nth-child(n+2):nth-child(-n+4) img {
+    aspect-ratio: 9 / 8;
+  }
+
+  #album-2024 .shots {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  #album-2024 .wide {
+    order: 1;
+  }
+
+  #album-2020 .shots a:nth-child(2) img,
+  #album-2020 .shots a:nth-child(3) img {
+    aspect-ratio: 1.41;
+  }
+}
+
+@media (max-width: 600px) {
+  .album[id^="album-20"] .shots a:first-child img {
+    aspect-ratio: auto;
+  }
+}
