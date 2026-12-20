@@ -77,57 +77,45 @@ h2 i {
 
 
 /* ----------------------------------------------------------------
-   Editions dropdown menu
+   Bootstrap dropdown menu
    ---------------------------------------------------------------- */
 
-summary {
-  list-style: none;
-  cursor: pointer;
+.dropdown-toggle {
+  display: block;
+
+  padding: 12px 0;
+
+  border: 0;
+  background: transparent;
+
+  color: inherit;
+  font: inherit;
 }
 
 
-summary::-webkit-details-marker {
-  display: none;
-}
+.dropdown-menu {
+  min-width: 8rem;
+  max-height: calc(100vh - 75px);
 
+  overflow-y: auto;
 
-summary i:last-child {
-  font-size: 0.65em;
-  margin: 0 0 0 4px;
-}
-
-
-details {
-  position: relative;
-}
-
-
-.years {
-  position: absolute;
-  z-index: 2;
-
-  top: calc(100% + 10px);
-  left: -12px;
-
-  width: 120px;
-
-  background: white;
   color: var(--navy);
 
-  border-radius: 5px;
   box-shadow: 0 6px 24px #0002;
 }
 
 
-.years a {
-  display: block;
+.dropdown-item {
+  color: inherit;
 
-  padding: 8px 18px;
+  padding: 7px 20px;
 }
 
 
-.years a:hover {
+.dropdown-item:hover,
+.dropdown-item:focus {
   background: #edf2f8;
+  color: var(--navy);
 }
 
 
@@ -292,6 +280,7 @@ p span::before {
 
 .next .btn {
   padding: 12px 21px;
+
   white-space: nowrap;
 }
 
@@ -635,7 +624,7 @@ footer a:hover {
 
 
   nav > a,
-  summary {
+  .dropdown-toggle {
     padding: 14px 0;
   }
 
@@ -651,11 +640,6 @@ footer a:hover {
     text-align: center;
 
     margin: 0 0 5px;
-  }
-
-
-  summary i:last-child {
-    display: none !important;
   }
 
 
