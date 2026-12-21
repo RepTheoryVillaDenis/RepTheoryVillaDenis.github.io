@@ -125,13 +125,10 @@ td, th {
   vertical-align: top;
 }
 
-address {
+#kontakt,
+#kontakt address {
+  text-align: left;
   font-style: normal;
-}
-
-.contact {
-  border-top: 3px solid #477ba4;
-  text-align: center;
 }
 
 .links {
