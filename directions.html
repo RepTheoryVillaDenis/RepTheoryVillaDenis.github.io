@@ -1,125 +1,30 @@
 <!doctype html>
 <html lang="en-GB">
-
-  <!-- ==========================================================
-       HEAD
-       ========================================================== -->
-
   <head>
-
     <meta charset="utf-8" />
-
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1"
-    />
-<section>
-  <h2>
-    <i class="fa-solid fa-train" aria-hidden="true"></i>
-    By train
-  </h2>
-
-  <p>
-    The nearest railway station is
-    <strong>Frankenstein (Pfalz)</strong>.
-  </p>
-
-  <p>
-    <strong>From Kaiserslautern:</strong><br>
-    Take the S-Bahn (S1 or S2) from Kaiserslautern
-    Hauptbahnhof towards Neustadt an der Weinstraße
-    or Mannheim. The journey takes approximately
-    10 minutes.
-  </p>
-
-  <p>
-    <strong>From Mannheim:</strong><br>
-    Take the S-Bahn (S1 or S2) from Mannheim
-    Hauptbahnhof towards Kaiserslautern or Homburg
-    (Saar), via Ludwigshafen and Neustadt an der
-    Weinstraße.
-  </p>
-
-  <hr>
-
-  <p>
-    <i class="fa-solid fa-person-walking"
-       aria-hidden="true"></i>
-    <strong>From the railway station:</strong><br>
-    Villa Denis is 900 metres from the station,
-    a walk of approximately 10–15 minutes.
-  </p>
-
-  <a href="#walking-route">
-    <i class="fa-solid fa-map-location-dot"
-       aria-hidden="true"></i>
-    Walking route from the station
-  </a>
-</section>
-    <title>
-      Directions | Representation Theory at the Villa Denis
-    </title>
-
-
-    <!-- Bootstrap 4 -->
-
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Directions | Representation Theory at the Villa Denis</title>
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
     />
-
-
-    <!-- Font Awesome -->
-
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
-
-
-    <!-- Custom CSS -->
-
     <link rel="stylesheet" href="css/cover.css" />
-
+    <link rel="stylesheet" href="css/directions.css" />
   </head>
-
-
-
-  <!-- ==========================================================
-       BODY
-       ========================================================== -->
-
   <body>
 
     <header>
-
-
-      <!-- ======================================================
-           NAVIGATION BAR
-           ====================================================== -->
-
-      <nav
-        class="wrap d-flex align-items-center"
-        aria-label="Main"
-      >
-
-
-        <!-- Home -->
-
+      <nav class="wrap d-flex align-items-center" aria-label="Main">
         <a href="index.html">
-
           <i class="fa-solid fa-house" aria-hidden="true"></i>
-
           Home
-
         </a>
 
-
-
-        <!-- Editions dropdown -->
-
         <div class="dropdown">
-
           <button
             class="dropdown-toggle"
             type="button"
@@ -128,575 +33,292 @@
             aria-haspopup="true"
             aria-expanded="false"
           >
-
-            <i
-              class="fa-solid fa-calendar-days"
-              aria-hidden="true"
-            ></i>
-
+            <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
             Editions
-
           </button>
 
-
-          <div
-            class="dropdown-menu"
-            aria-labelledby="editionsDropdown"
-          >
-
-            <a class="dropdown-item" href="/RepVillaDenis27/">
-              2027
-            </a>
-
-            <a class="dropdown-item" href="/RepVillaDenis26/">
-              2026
-            </a>
-
-            <a class="dropdown-item" href="/RepVillaDenis24/">
-              2024
-            </a>
-
-            <a class="dropdown-item" href="/RepVillaDenis23/">
-              2023
-            </a>
-
-            <a class="dropdown-item" href="/RepVillaDenis22/">
-              2022
-            </a>
-
-            <a class="dropdown-item" href="/RepVillaDenis21/">
-              2021
-            </a>
-
-            <a class="dropdown-item" href="/RepVillaDenis20/">
-              2020
-            </a>
-
-            <a class="dropdown-item" href="/RepVillaDenis19/">
-              2019
-            </a>
-
-            <a class="dropdown-item" href="/RepKL17/">
-              2017
-            </a>
-
+          <div class="dropdown-menu" aria-labelledby="editionsDropdown">
+            <a class="dropdown-item" href="/RepVillaDenis27/">2027</a>
+            <a class="dropdown-item" href="/RepVillaDenis26/">2026</a>
+            <a class="dropdown-item" href="/RepVillaDenis24/">2024</a>
+            <a class="dropdown-item" href="/RepVillaDenis23/">2023</a>
+            <a class="dropdown-item" href="/RepVillaDenis22/">2022</a>
+            <a class="dropdown-item" href="/RepVillaDenis21/">2021</a>
+            <a class="dropdown-item" href="/RepVillaDenis20/">2020</a>
+            <a class="dropdown-item" href="/RepVillaDenis19/">2019</a>
+            <a class="dropdown-item" href="/RepKL17/">2017</a>
           </div>
-
         </div>
 
-
-
-        <!-- Directions -->
-
         <a href="directions.html" aria-current="page">
-
-          <i
-            class="fa-solid fa-location-dot"
-            aria-hidden="true"
-          ></i>
-
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
           Directions
-
         </a>
-
-
-
-        <!-- Photos -->
-
         <a href="photos.html">
-
-          <i
-            class="fa-solid fa-camera"
-            aria-hidden="true"
-          ></i>
-
+          <i class="fa-solid fa-camera" aria-hidden="true"></i>
           Photos
-
         </a>
-
-
-
-        <!-- RPTU logo -->
-
         <a class="logo ml-auto" href="https://rptu.de/">
-
           <img
             src="images/cover/Logo_RPTU_blau.png"
             alt="RPTU Kaiserslautern-Landau"
           />
-
         </a>
-
       </nav>
 
-
-
-      <!-- ======================================================
-           JUMBOTRON
-           ====================================================== -->
-
       <div class="hero route-hero">
-
-
-        <!-- Left column: title and address -->
-
         <div>
-
           <h1>Directions</h1>
-
-
           <address>
-
-            <a
-              href="https://rptu.de/ueber-die-rptu/stiften-und-foerdern/tagungszentrum-villa-denis"
-            >
-
+            <a href="https://rptu.de/ueber-die-rptu/stiften-und-foerdern/tagungszentrum-villa-denis">
               Tagungszentrum Villa Denis
-
-              <i
-                class="fa-solid fa-arrow-up-right-from-square external-icon"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+                 aria-hidden="true"></i>
             </a>
-
             <br />
-
             Diemerstein 9, 67468 Frankenstein (Pfalz), Germany
-
           </address>
-
         </div>
-
-
-
-        <!-- Right column: photograph -->
-
         <img
           src="images/cover/frankenstein.jpg"
           alt="The castle ruins above Frankenstein in the Palatinate"
         />
-
       </div>
-
     </header>
 
-
-
-    <!-- ==========================================================
-         MAIN CONTENT
-         ========================================================== -->
-
     <main class="wrap routes">
-
-
-      <!-- ======================================================
-           BY TRAIN
-           ====================================================== -->
-
+      <!-- Rail connections and the walk from the station -->
       <section>
-  <h2>
-    <i class="fa-solid fa-train" aria-hidden="true"></i>
-    By train
-  </h2>
+        <h2>
+          <i class="fa-solid fa-train" aria-hidden="true"></i>
+          By train
+        </h2>
 
-  <p>
-    The nearest railway station is
-    <strong>Frankenstein (Pfalz)</strong>.
-  </p>
+        <p>
+          Take the S-Bahn (S1 or S2) to <strong>Frankenstein (Pfalz)</strong>.
+        </p>
 
-  <p>
-    <strong>From Kaiserslautern:</strong><br>
-    Take the S-Bahn (S1 or S2) from Kaiserslautern
-    Hauptbahnhof towards Neustadt an der Weinstraße
-    or Mannheim. The journey takes approximately
-    10 minutes.
-  </p>
+        <p>
+          <strong>From Kaiserslautern Hauptbahnhof</strong><br />
+          Take a train towards Neustadt an der Weinstraße or Mannheim.
+          The journey takes about 10 minutes.
+        </p>
 
-  <p>
-    <strong>From Mannheim:</strong><br>
-    Take the S-Bahn (S1 or S2) from Mannheim
-    Hauptbahnhof towards Kaiserslautern or Homburg
-    (Saar), via Ludwigshafen and Neustadt an der
-    Weinstraße.
-  </p>
+        <p>
+          <strong>From Mannheim Hauptbahnhof</strong><br />
+          Take a direct train towards Kaiserslautern or Homburg (Saar)
+          via Ludwigshafen and Neustadt an der Weinstraße.
+        </p>
 
-  <hr>
-
-  <p>
-    <i class="fa-solid fa-person-walking"
-       aria-hidden="true"></i>
-    <strong>From the railway station:</strong><br>
-    Villa Denis is 900 metres from the station,
-    a walk of approximately 10–15 minutes.
-  </p>
-
-  <a href="#walking-route">
-    <i class="fa-solid fa-map-location-dot"
-       aria-hidden="true"></i>
-    Walking route from the station
-  </a>
-</section>
-
-
-
-      <!-- ======================================================
-           BY CAR
-           ====================================================== -->
-
-      <section>
-  <h2>
-    <i class="fa-solid fa-car" aria-hidden="true"></i>
-    By car
-  </h2>
-
-  <p>
-    <strong>From Kaiserslautern:</strong><br>
-    Follow the B37 towards Hochspeyer and
-    Neustadt an der Weinstraße. Continue through
-    Hochspeyer towards Frankenstein.
-  </p>
-
-  <p>
-    <strong>From Mannheim:</strong><br>
-    Take the A6 towards Kaiserslautern and
-    Saarbrücken. Leave the motorway at
-    Enkenbach-Alsenborn and follow the B48
-    towards Hochspeyer, then the B37 towards
-    Frankenstein.
-  </p>
-
-  <p>
-    <strong>From Karlsruhe:</strong><br>
-    Take the A65 towards Landau and Neustadt
-    an der Weinstraße. From Neustadt, follow
-    the B39 towards Kaiserslautern, via
-    Lambrecht, until you reach Frankenstein.
-  </p>
-
-  <p>
-    <strong>From the north (Mainz or Koblenz):</strong><br>
-    From Koblenz, take the A61 southwards and
-    join the A63 at the Alzey motorway interchange.
-    From Mainz, take the A63 directly towards
-    Kaiserslautern. At Dreieck Kaiserslautern,
-    join the A6 towards Mannheim and leave at
-    Enkenbach-Alsenborn. Follow the B48 towards
-    Hochspeyer, then the B37 towards Frankenstein.
-  </p>
-
-  <hr>
-
-  <p>
-    <i class="fa-solid fa-diamond-turn-right"
-       aria-hidden="true"></i>
-    <strong>In Frankenstein:</strong><br>
-    At the <strong>Landgasthof Schlossberg</strong>
-    (Hauptstraße 1, 67468 Frankenstein),
-    turn into Diemersteiner Straße towards
-    Diemerstein.
-  </p>
-
-  <p>
-    Follow the road for <strong>700 metres</strong>.
-    Villa Denis is on your right.
-  </p>
-
-  <a href="https://rptu.de/fileadmin/prum/webred/Leben_Kultur/Anfahrtsskizze_Villa-Denis.pdf">
-    <i class="fa-solid fa-file-pdf"
-       aria-hidden="true"></i>
-    Driving directions (PDF, in German)
-    <i class="fa-solid fa-arrow-up-right-from-square external-icon"
-       aria-hidden="true"></i>
-  </a>
-</section>
-
-
-
-      <!-- ======================================================
-           INTERACTIVE MAP
-           ====================================================== -->
-
-      <section id="walking-route">
-
-
-        <!-- Map heading -->
-
-        <div class="route-heading">
-
-          <h2>
-
-            <i
-              class="fa-solid fa-map-location-dot"
-              aria-hidden="true"
-            ></i>
-
-            Frankenstein station to Villa Denis
-
-          </h2>
-
-
-
-          <!-- Link to full map -->
-
-          <a
-            href="https://umap.openstreetmap.fr/de/map/frankenstein-to-villa-denis_145031"
-          >
-
-            Open full map
-
-            <i
-              class="fa-solid fa-arrow-up-right-from-square external-icon"
-              aria-hidden="true"
-            ></i>
-
+        <div class="rail-links">
+          <a href="https://int.bahn.de/en">
+            Deutsche Bahn
+            <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+               aria-hidden="true"></i>
           </a>
-
+          <a href="https://www.vrn.de/">
+            VRN regional transport
+            <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+               aria-hidden="true"></i>
+          </a>
         </div>
 
+        <div class="last-leg">
+          <h3>
+            <i class="fa-solid fa-person-walking" aria-hidden="true"></i>
+            On foot from the station
+          </h3>
+          <p>
+            Villa Denis is <strong>900 m</strong> from the station.
+            Allow <strong>10–15 minutes</strong> for the walk.
+          </p>
+          <a href="#walking-route">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            View the walking route
+          </a>
+        </div>
+      </section>
 
+      <!-- Driving directions -->
+      <section>
+        <h2>
+          <i class="fa-solid fa-car" aria-hidden="true"></i>
+          By car
+        </h2>
 
-        <!-- Embedded OpenStreetMap -->
+        <p>
+          <a href="https://rptu.de/fileadmin/prum/webred/Leben_Kultur/Anfahrtsskizze_Villa-Denis.pdf">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+            Driving directions (PDF, in German)
+            <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+               aria-hidden="true"></i>
+          </a>
+        </p>
 
+        <p>Select your starting point for directions to Frankenstein.</p>
+
+        <div class="drive-options">
+          <details>
+            <summary>From Kaiserslautern</summary>
+            <p>
+              Take the B37 towards Neustadt an der Weinstraße.
+              Continue through Hochspeyer towards Frankenstein.
+            </p>
+          </details>
+
+          <details>
+            <summary>From Mannheim</summary>
+            <p>
+              Take the A6 towards Kaiserslautern and Saarbrücken.
+              Leave at Enkenbach-Alsenborn and follow the B48 towards
+              Hochspeyer. In Hochspeyer, take the B37 towards
+              Neustadt an der Weinstraße and continue to Frankenstein.
+            </p>
+          </details>
+
+          <details>
+            <summary>From Karlsruhe</summary>
+            <p>
+              Take the A65 towards Landau and Neustadt an der Weinstraße.
+              At Neustadt, follow signs for Lambrecht and Kaiserslautern.
+              Take the B39 through Lambrecht to Frankenstein, then
+              follow the B37 towards Kaiserslautern.
+            </p>
+          </details>
+
+          <details>
+            <summary>From the north (Mainz or Koblenz)</summary>
+            <p>
+              <strong>From Koblenz,</strong> take the A61 south and join
+              the A63 towards Kaiserslautern at Kreuz Alzey.
+              <strong>From Mainz,</strong> take the A63 directly towards
+              Kaiserslautern.
+            </p>
+            <p>
+              At Dreieck Kaiserslautern, join the A6 towards Mannheim.
+              Leave at Enkenbach-Alsenborn and follow the B48 towards
+              Hochspeyer. In Hochspeyer, take the B37 towards
+              Neustadt an der Weinstraße and continue to Frankenstein.
+            </p>
+          </details>
+        </div>
+
+        <div class="last-leg">
+          <h3>
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            In Frankenstein
+          </h3>
+          <p>
+            At the <strong>Landgasthof Schlossberg</strong>
+            (Hauptstraße 1), turn into Diemersteiner Straße towards
+            Diemerstein. Follow the road for <strong>700 m</strong>.
+            Villa Denis is on your right.
+          </p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Landgasthof+Schlossberg%2C+Hauptstra%C3%9Fe+1%2C+67468+Frankenstein%2C+Germany">
+            Show the inn on the map
+            <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+               aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+
+      <section id="walking-route">
+        <div class="route-heading">
+          <h2>
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            Frankenstein station to Villa Denis
+          </h2>
+          <a href="https://umap.openstreetmap.fr/de/map/frankenstein-to-villa-denis_145031">
+            Open full map
+            <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+               aria-hidden="true"></i>
+          </a>
+        </div>
         <iframe
           title="Walking route from Frankenstein (Pfalz) station to Villa Denis"
           src="https://umap.openstreetmap.fr/de/map/frankenstein-to-villa-denis_145031?scrollWheelZoom=false&amp;zoomControl=true&amp;allowEdit=false&amp;captionBar=false#15/49.4401/7.9669"
           loading="lazy"
         ></iframe>
-
       </section>
-
-
     </main>
 
-
-
-    <!-- ==========================================================
-         FOOTER
-         ========================================================== -->
-
+    <!-- Footer -->
     <footer>
-
       <div class="wrap">
-
-
-        <!-- ====================================================
-             FOOTER COLUMNS
-             ==================================================== -->
-
         <div class="footer-columns">
 
-
-          <!-- Column 1: Organisers -->
-
           <div>
-
             <h2>
-
-              <i
-                class="fa-solid fa-building-columns"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
               Organisers
-
             </h2>
-
-
             <a href="https://agag-malle.math.rptu.de/~malle/de/group.html">
-
               AG Darstellungstheorie
-
-              <i
-                class="fa-solid fa-arrow-up-right-from-square external-icon"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+                 aria-hidden="true"></i>
             </a>
-
-
             <a href="https://math.rptu.de/">
-
               Fachbereich Mathematik
-
-              <i
-                class="fa-solid fa-arrow-up-right-from-square external-icon"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+                 aria-hidden="true"></i>
             </a>
-
-
             <a href="https://rptu.de/">
-
               RPTU Kaiserslautern-Landau
-
-              <i
-                class="fa-solid fa-arrow-up-right-from-square external-icon"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+                 aria-hidden="true"></i>
             </a>
-
           </div>
 
-
-
-          <!-- Column 2: Meetings -->
-
           <div>
-
             <h2>
-
-              <i
-                class="fa-solid fa-calendar-days"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
               Meetings
-
             </h2>
-
-
-            <a href="/RepVillaDenis27/">
-              Next edition · 2027
-            </a>
-
-
-            <a href="index.html#photos">
-              Previous editions
-            </a>
-
+            <a href="/RepVillaDenis27/">Next edition · 2027</a>
+            <a href="index.html#photos">Previous editions</a>
           </div>
 
-
-
-          <!-- Column 3: Location -->
-
           <div>
-
             <h2>
-
-              <i
-                class="fa-solid fa-location-dot"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
               Location
-
             </h2>
-
-
-            <a
-              href="https://rptu.de/ueber-die-rptu/stiften-und-foerdern/tagungszentrum-villa-denis"
-            >
-
+            <a href="https://rptu.de/ueber-die-rptu/stiften-und-foerdern/tagungszentrum-villa-denis">
               Tagungszentrum Villa Denis
-
-              <i
-                class="fa-solid fa-arrow-up-right-from-square external-icon"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+                 aria-hidden="true"></i>
             </a>
-
-
             Diemerstein 9<br />
             67468 Frankenstein (Pfalz), Germany
-
           </div>
 
-
         </div>
-
-
-
-        <!-- ====================================================
-             FOOTER BOTTOM
-             ==================================================== -->
 
         <div class="footer-bottom">
-
-
-          <!-- Technical information -->
-
           <small>
-            Coded with HTML5, CSS3, Bootstrap 4, JavaScript
-            and Font Awesome.
+            Coded with HTML5, CSS3, Bootstrap 4, JavaScript and Font Awesome.
           </small>
-
-
-
-          <!-- Legal information -->
 
           <div class="footer-legal">
-
-
             <a href="https://rptu.de/impressum">
-
               Impressum
-
-              <i
-                class="fa-solid fa-arrow-up-right-from-square external-icon"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+                 aria-hidden="true"></i>
             </a>
-
-
             <span aria-hidden="true">|</span>
-
-
             <a href="https://rptu.de/datenschutzerklaerung">
-
               Datenschutz
-
-              <i
-                class="fa-solid fa-arrow-up-right-from-square external-icon"
-                aria-hidden="true"
-              ></i>
-
+              <i class="fa-solid fa-arrow-up-right-from-square external-icon"
+                 aria-hidden="true"></i>
             </a>
-
-
           </div>
-
-
-
-          <!-- Photo credits -->
-
-          <small>
-            Photographs © Caroline Lassueur
-          </small>
-
-
+          <small>Photographs © Caroline Lassueur</small>
         </div>
-
       </div>
-
     </footer>
 
-
-
-    <!-- ==========================================================
-         JAVASCRIPT
-         ========================================================== -->
-
-
-    <!-- jQuery -->
-
-    <script
-      src="https://code.jquery.com/jquery-3.7.1.slim.min.js"
-    ></script>
-
-
-    <!-- Bootstrap 4 including Popper -->
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
-    ></script>
-
-
+    <!-- jQuery must load before Bootstrap. The bundle includes Popper. -->
+    <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
   </body>
-
 </html>
