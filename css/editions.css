@@ -194,6 +194,7 @@ details[open] summary:after {
   content: "−";
 }
 .abstract {
+  text-align: justify;
   padding: 16px 0 5px;
   color: #344b63;
   overflow-wrap: anywhere;
