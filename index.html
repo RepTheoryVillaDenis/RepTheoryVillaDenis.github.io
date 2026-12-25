@@ -39,6 +39,8 @@
 
     <link rel="stylesheet" href="css/timeline.css" />
     <script defer src="js/edition-view.js"></script>
+    <link rel="stylesheet" href="css/carousel.css" />
+    <script defer src="js/carousel.js"></script>
   </head>
 
 
@@ -207,10 +209,31 @@
 
         <!-- Right column: photograph -->
 
-        <img
-          src="images/cover/frankenstein.jpg"
-          alt="The castle ruins above Frankenstein in the Palatinate"
-        />
+        <div class="villa-slider" role="region" aria-label="Villa Denis and surroundings" aria-roledescription="carousel">
+          <img class="active" src="images/cover/frankenstein.jpg"
+               alt="Villa Denis and the castle ruins" />
+          <img src="images/photos/villa/thumbs/Villa16Juli2.JPG"
+               data-original="images/photos/villa/Villa16Juli2.JPG"
+               alt="Villa Denis from the road" aria-hidden="true" />
+          <img src="images/photos/villa/thumbs/Villa15Juli2.JPG"
+               data-original="images/photos/villa/Villa15Juli2.JPG"
+               alt="Villa Denis in the mist" aria-hidden="true" />
+          <img src="images/photos/villa/thumbs/Villa16Juli.JPG"
+               data-original="images/photos/villa/Villa16Juli.JPG"
+               alt="The garden in July" aria-hidden="true" />
+          <img src="images/photos/surroundings/thumbs/BurgFrankenstein.JPG"
+               data-original="images/photos/surroundings/BurgFrankenstein.JPG"
+               alt="Frankenstein Castle and the church" aria-hidden="true" />
+          <img src="images/photos/surroundings/thumbs/Burg_Frankenstein_B.jpeg"
+               data-original="images/photos/surroundings/Burg_Frankenstein_B.jpeg"
+               alt="Frankenstein Castle" aria-hidden="true" />
+          <img src="images/photos/surroundings/thumbs/Rattenfels_Diemerstein.jpeg"
+               data-original="images/photos/surroundings/Rattenfels_Diemerstein.jpeg"
+               alt="Rattenfels, Diemerstein" aria-hidden="true" />
+          <div class="villa-controls" hidden>
+            <div class="villa-dots"></div>
+          </div>
+        </div>
 
       </div>
 
