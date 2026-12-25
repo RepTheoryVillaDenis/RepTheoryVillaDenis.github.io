@@ -1,3 +1,59 @@
+/* Previous editions: layout controls */
+.edition-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #cdd7e3;
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+}
+
+#photos .edition-heading h2 {
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+.view-switch:not([hidden]) {
+  display: inline-flex;
+  background: white;
+  border: 1px solid #cdd7e3;
+  border-radius: 6px;
+  padding: 3px;
+}
+
+.view-switch button {
+  border: none;
+  border-radius: 4px;
+  padding: 8px 13px;
+  color: #315374;
+  font: 600 14px Arial, sans-serif;
+  background: transparent;
+  cursor: pointer;
+}
+
+.view-switch i { margin-right: 5px; }
+.view-switch button:hover { background: #edf4fa; }
+.view-switch button:focus-visible { outline: 3px solid #72a4c9; }
+
+.view-switch button[aria-pressed="true"] {
+  background: #112955;
+  color: white;
+}
+
+#edition-list.gallery {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gallery .edition { display: grid; grid-template-columns: 1fr auto; align-items: center; }
+.gallery .edition img { grid-column: 1 / -1; }
+.gallery .edition small { display: none; }
+.gallery .edition i { margin-right: 18px; }
+
 /* Previous editions */
 .timeline {
   --line: #9fb7ce;
@@ -180,4 +236,46 @@
 @media (max-width: 360px) {
   .timeline a i { display: none; }
   .timeline small { font-size: 12px; }
+}
+
+/* Draw the line and reveal the cards only in timeline view. */
+@media (prefers-reduced-motion: no-preference) {
+  .timeline.drawing::before {
+    transform-origin: top;
+    transform: scaleY(var(--progress, 0));
+  }
+
+  .timeline.drawing li::before,
+  .timeline.drawing li::after {
+    transition: opacity .25s;
+  }
+
+  .timeline.drawing li a {
+    transition: opacity .55s, translate .55s ease-out,
+                transform .22s, box-shadow .22s;
+  }
+
+  .timeline.drawing li:not(.shown)::before,
+  .timeline.drawing li:not(.shown)::after,
+  .timeline.drawing li:not(.shown) a {
+    opacity: 0;
+  }
+
+  .timeline.drawing li:not(.shown) a {
+    translate: -18px 0;
+    pointer-events: none;
+  }
+
+  .timeline.drawing li:nth-child(even):not(.shown) a {
+    translate: 18px 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .timeline.drawing li:nth-child(even):not(.shown) a { translate: -18px 0; }
+}
+
+@media (max-width: 480px) {
+  .edition-heading { justify-content: center; }
+  .view-switch button { padding: 9px 15px; }
 }
