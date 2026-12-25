@@ -37,6 +37,8 @@
 
     <link rel="stylesheet" href="css/cover.css" />
 
+    <link rel="stylesheet" href="css/timeline.css" />
+    <script defer src="js/edition-view.js"></script>
   </head>
 
 
@@ -277,220 +279,150 @@
            PREVIOUS EDITIONS
            ====================================================== -->
 
-      <section id="photos">
-
-        <h2>
-
-  
-          <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> 
-          Previous editions
-        
-        </h2>
-
-
-        <div class="gallery">
-
-
-          <!-- 2026 -->
-
-          <a class="edition" href="/RepVillaDenis26/">
-
-            <img
-              src="images/cover/GroupPhoto_26_Villa_B.JPG"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2026
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
-
-          <!-- 2024 -->
-
-          <a class="edition" href="/RepVillaDenis24/">
-
-            <img
-              src="images/cover/Group_24.JPG"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2024
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
-
-          <!-- 2023 -->
-
-          <a class="edition" href="/RepVillaDenis23/">
-
-            <img
-              src="images/cover/Group23B-min.JPG"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2023
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
-
-          <!-- 2022 -->
-
-          <a class="edition" href="/RepVillaDenis22/">
-
-            <img
-              src="images/cover/Group22.JPG"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2022
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
-
-          <!-- 2021 -->
-
-          <a class="edition" href="/RepVillaDenis21/">
-
-            <img
-              src="images/cover/Group21B.JPG"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2021
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
-
-          <!-- 2020 -->
-
-          <a class="edition" href="/RepVillaDenis20/">
-
-            <img
-              src="images/cover/Group_20_C.jpeg"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2020
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
-
-          <!-- 2019 -->
-
-          <a class="edition" href="/RepVillaDenis19/">
-
-            <img
-              src="images/cover/group2019.jpeg"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2019
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
-
-          <!-- 2017 -->
-
-          <a class="edition" href="/RepKL17/">
-
-            <img
-              src="images/cover/RepKL17_2.jpg"
-              alt=""
-              loading="lazy"
-            />
-
-            <span>
-
-              2017
-
-              <i
-                class="fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-
-            </span>
-
-          </a>
-
-
+      <section id="photos" aria-labelledby="editions-title">
+        <div class="edition-heading">
+          <h2 id="editions-title">
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+            Previous editions
+          </h2>
+
+          <div class="view-switch" role="group" aria-label="Edition layout" hidden>
+            <button type="button" data-view="grid"
+                    aria-controls="edition-list" aria-pressed="true">
+              <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
+              Grid
+            </button>
+            <button type="button" data-view="timeline"
+                    aria-controls="edition-list" aria-pressed="false">
+              <i class="fa-solid fa-timeline" aria-hidden="true"></i>
+              Timeline
+            </button>
+          </div>
         </div>
+
+        <ol class="gallery" id="edition-list">
+
+          <li>
+            <a class="edition" href="/RepVillaDenis26/">
+              <img
+                src="images/cover/GroupPhoto_26_Villa_B.JPG"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2026
+                <small>26–27 February</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+          <li>
+            <a class="edition" href="/RepVillaDenis24/">
+              <img
+                src="images/cover/Group_24.JPG"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2024
+                <small>27–28 September</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+          <li>
+            <a class="edition" href="/RepVillaDenis23/">
+              <img
+                src="images/cover/Group23B-min.JPG"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2023
+                <small>6–7 October</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+          <li>
+            <a class="edition" href="/RepVillaDenis22/">
+              <img
+                src="images/cover/Group22.JPG"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2022
+                <small>30&nbsp;September – 1&nbsp;October</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+          <li>
+            <a class="edition" href="/RepVillaDenis21/">
+              <img
+                src="images/cover/Group21B.JPG"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2021
+                <small>15–16 July</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+          <li>
+            <a class="edition" href="/RepVillaDenis20/">
+              <img
+                src="images/cover/Group_20_C.jpeg"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2020
+                <small>17–18 September</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+          <li>
+            <a class="edition" href="/RepVillaDenis19/">
+              <img
+                src="images/cover/group2019.jpeg"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2019
+                <small>15 October</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+          <li>
+            <a class="edition" href="/RepKL17/">
+              <img
+                src="images/cover/RepKL17_2.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <span>
+                2017
+                <small>13–14 July</small>
+              </span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </li>
+
+        </ol>
 
       </section>
 
