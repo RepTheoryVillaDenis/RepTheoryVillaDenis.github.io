@@ -1,0 +1,183 @@
+/* Previous editions */
+.timeline {
+  --line: #9fb7ce;
+  --axis: 50%;
+  --step: clamp(128px, 13vw, 154px);
+  position: relative;
+  max-width: 1060px;
+  margin: 48px auto 38px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Vertical line and three short segments above the newest meeting */
+.timeline::before,
+.timeline::after {
+  content: "";
+  position: absolute;
+  left: var(--axis);
+  width: 1px;
+  background: var(--line);
+}
+
+.timeline::before {
+  top: 10px;
+  bottom: calc(var(--step) / 2);
+}
+
+.timeline::after {
+  top: -26px;
+  height: 7px;
+  box-shadow: 0 12px var(--line), 0 24px var(--line);
+}
+
+.timeline li {
+  position: relative;
+  height: var(--step);
+  display: flex;
+  align-items: center;
+}
+
+.timeline li:nth-child(even) {
+  justify-content: flex-end;
+}
+
+/* Connectors and diamonds */
+.timeline li::before,
+.timeline li::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: var(--axis);
+}
+
+.timeline li::before {
+  width: 44px;
+  height: 1px;
+  background: var(--line);
+}
+
+.timeline li:nth-child(odd)::before {
+  margin-left: -44px;
+}
+
+.timeline li::after {
+  width: 10px;
+  height: 10px;
+  margin: -5px;
+  transform: rotate(45deg);
+  background: #f6f8fb;
+  border: 2px solid #477298;
+  box-shadow: 0 0 0 3px #f6f8fb;
+}
+
+/* Photographs and captions */
+.timeline a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: calc(50% - 44px);
+  padding: 5px;
+  background: white;
+  color: #112955;
+  border: 1px solid #dfe5ec;
+  border-radius: 5px;
+  box-shadow: 0 4px 14px #1129550d;
+  text-decoration: none;
+}
+
+.timeline img {
+  width: 55%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.timeline a[href*="RepVillaDenis20"] img {
+  object-position: 50% 77%;
+}
+
+.timeline a[href*="RepVillaDenis19"] img {
+  object-position: 50% 0%;
+}
+
+.timeline span {
+  flex: 1;
+  padding: 7px 3%;
+  font: 28px/1.12 Georgia, serif;
+}
+
+.timeline small {
+  display: block;
+  margin-top: 5px;
+  color: #536983;
+  font: 15px/1.4 Georgia, serif;
+}
+
+.timeline a i {
+  margin-right: 4%;
+  font-size: 14px;
+  color: #50769b;
+}
+
+.timeline a:hover,
+.timeline a:focus-visible {
+  box-shadow: 0 8px 20px #11295520;
+  text-decoration: none;
+}
+
+.timeline li:has(a:hover)::after,
+.timeline li:focus-within::after {
+  background: #112955;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .timeline a {
+    transition: transform .22s, box-shadow .22s;
+  }
+
+  .timeline a:hover,
+  .timeline a:focus-visible {
+    transform: translateY(-3px);
+  }
+}
+
+@media (min-width: 801px) {
+  .timeline li:nth-child(even) img {
+    order: 3;
+  }
+}
+
+@media (max-width: 950px) {
+  .timeline img { width: 52%; }
+  .timeline small { font-size: 14px; }
+}
+
+/* Single column on narrow screens */
+@media (max-width: 800px) {
+  .timeline {
+    --axis: 7px;
+    --line: #a4bcd1;
+    max-width: 510px;
+    margin: 44px auto 0;
+  }
+
+  .timeline::before { bottom: 0; }
+
+  .timeline li {
+    height: auto;
+    padding-left: 30px;
+    margin-bottom: 17px;
+  }
+
+  .timeline li::before { width: 23px; }
+  .timeline li:nth-child(odd)::before { margin-left: 0; }
+  .timeline a { width: 100%; }
+  .timeline span { font-size: 21px; }
+  .timeline small { font-size: 13px; }
+}
+
+@media (max-width: 360px) {
+  .timeline a i { display: none; }
+  .timeline small { font-size: 12px; }
+}
