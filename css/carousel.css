@@ -16,7 +16,7 @@
   inset: 0;
   height: 100%;
   width: 100%;
-  object-fit: contain;
+  object-fit: cover;
   opacity: 0;
   transition: opacity .4s;
 }
@@ -73,4 +73,28 @@
 @media (prefers-reduced-motion: reduce) {
   .villa-slider::before,
   .hero .villa-slider img { transition: none; }
+}
+
+.hero .villa-slider img:nth-child(2) {
+  object-position: 50% 33%;
+}
+
+.hero .villa-slider img:nth-child(3) {
+  object-position: 50% 41%;
+}
+
+.hero .villa-slider img:nth-child(4) {
+  object-position: 50% 48%;
+}
+
+.hero .villa-slider img:nth-child(5) {
+  object-position: 50% 56%;
+}
+
+.hero .villa-slider img:nth-child(6) {
+  object-position: 50% 39%;
+}
+
+.hero .villa-slider img:nth-child(7) {
+  object-position: 50% 45%;
 }
