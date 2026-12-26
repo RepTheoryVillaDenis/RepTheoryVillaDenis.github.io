@@ -9,11 +9,6 @@
   content: "";
   display: block;
   padding-top: 48.59%;
-  transition: padding-top .45s ease;
-}
-
-.villa-slider.tall::before {
-  padding-top: 75%;
 }
 
 .hero .villa-slider img {
